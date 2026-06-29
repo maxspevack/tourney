@@ -1,0 +1,14 @@
+Python
+JavaScript
+TypeScript
+Rust
+Go
+C
+C++
+Java
+Ruby
+Swift
+Kotlin
+Haskell
+Lua
+Zig

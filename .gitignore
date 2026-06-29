@@ -1,0 +1,11 @@
+# Tournament databases are generated per run, one per input list.
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
